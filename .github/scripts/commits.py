@@ -190,7 +190,24 @@ def render(today, total, days, root=ROOT):
     readme.write_text(result, encoding="utf-8")
     print(caption, *counts)
 
+def wait_for_index():
+    """On a push, let GitHub Search catch up with the profile branch."""
+    if os.getenv("GITHUB_EVENT_NAME") != "push":
+        return
+    head = os.environ["GITHUB_SHA"]
+    for attempt in range(10):
+        recent = search(" repo:denissavishchev/denissavishchev", size=50)
+        if any(item["sha"] == head for item in recent["items"]):
+            print("Profile change indexed.")
+            return
+        if attempt < 9:
+            time.sleep(10)
+    # A collaborator or bot's commit might never match the profile author.
+    print("Using the latest available public counts.")
+
+
 if __name__ == "__main__":
+    wait_for_index()
     now = datetime.now(timezone.utc).date()
     all_time = search(size=1)["total_count"]
     render(now, all_time, authored_days(window_start(now), now))
