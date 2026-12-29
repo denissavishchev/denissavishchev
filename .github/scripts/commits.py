@@ -29,7 +29,7 @@ def search(qualifier="", page=1, size=100):
     raise RuntimeError("Incomplete GitHub search. Keeping the last successful chart.")
 
 
-def authored_days(first, last):
+def authored_days(first, last, seen=None):
     # Search exposes at most 1,000 items per query. Split longer periods if needed.
     dates = f" author-date:{first}..{last}"
     data = search(dates)
@@ -38,12 +38,14 @@ def authored_days(first, last):
         if first == last:
             raise RuntimeError("Search limit exceeded in one day.")
         mid = first + timedelta(days=(last - first).days // 2)
-        return authored_days(first, mid) + authored_days(mid + timedelta(days=1), last)
+        return authored_days(first, mid, seen) + authored_days(mid + timedelta(days=1), last, seen)
     items = list(data["items"])
     for page in range(2, (count + 99) // 100 + 1):
         items.extend(search(dates, page)["items"])
     if len(items) != count or len({i["url"] for i in items}) != count:
         raise RuntimeError("Search results changed during pagination.")
+    if seen is not None:
+        seen.update(i["sha"] for i in items)
     return [datetime.fromisoformat(i["commit"]["author"]["date"].replace("Z", "+00:00"))
             .astimezone(timezone.utc).date() for i in items]
 
@@ -190,24 +192,23 @@ def render(today, total, days, root=ROOT):
     readme.write_text(result, encoding="utf-8")
     print(caption, *counts)
 
-def wait_for_index():
-    """On a push, let GitHub Search catch up with the profile branch."""
-    if os.getenv("GITHUB_EVENT_NAME") != "push":
-        return
-    head = os.environ["GITHUB_SHA"]
-    for attempt in range(10):
-        recent = search(" repo:denissavishchev/denissavishchev", size=50)
-        if any(item["sha"] == head for item in recent["items"]):
-            print("Profile change indexed.")
-            return
-        if attempt < 9:
-            time.sleep(10)
-    # A collaborator or bot's commit might never match the profile author.
-    print("Using the latest available public counts.")
+
+def read_activity(today):
+    """For pushes, check the exact data used by the chart for the new commit."""
+    head = os.getenv("GITHUB_SHA") if os.getenv("GITHUB_EVENT_NAME") == "push" else None
+    for attempt in range(13):
+        seen = set()
+        days = authored_days(window_start(today), today, seen)
+        if not head or head in seen:
+            break
+        if attempt < 12:
+            time.sleep(15)
+    else:
+        # A collaborator or bot's commit might never match the profile author.
+        print("Using the latest available public counts.")
+    return search(size=1)["total_count"], days
 
 
 if __name__ == "__main__":
-    wait_for_index()
     now = datetime.now(timezone.utc).date()
-    all_time = search(size=1)["total_count"]
-    render(now, all_time, authored_days(window_start(now), now))
+    render(now, *read_activity(now))

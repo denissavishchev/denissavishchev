@@ -26,7 +26,7 @@
 <!-- commits:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/commits.svg">
-  <img src="assets/commits-light.svg" width="100%" alt="Public commits — 1,009 all time, 76 in 365 days, 19 in 30 days and 10 in 7 days. Last 16 weeks: 3, 1, 0, 4, 7, 7, 15, 5, 0, 3, 0, 0, 0, 4, 5, 10.">
+  <img src="assets/commits-light.svg" width="100%" alt="Public commits — 1,010 all time, 77 in 365 days, 20 in 30 days and 11 in 7 days. Last 16 weeks: 3, 1, 0, 4, 7, 7, 15, 5, 0, 3, 0, 0, 0, 4, 5, 11.">
 </picture>
 
 <sub>Public commits on default branches · Each point ends a seven-day period · 29 Dec 2026 (UTC)</sub>
@@ -36,7 +36,7 @@
 
 Jan **1** · Feb **0** · Mar **0** · Apr **0** · May **0** · Jun **5**
 
-Jul **4** · Aug **2** · Sep **4** · Oct **38** · Nov **3** · Dec **19**
+Jul **4** · Aug **2** · Sep **4** · Oct **38** · Nov **3** · Dec **20**
 
 </details>
 <!-- commits:end -->
