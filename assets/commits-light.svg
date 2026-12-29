@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="832" height="344" viewBox="0 0 832 344" role="img" aria-labelledby="t d">
 <title id="t">Public commits by Denis Savishchev</title>
-<desc id="d">Commits per seven days, by period end. 15 Sep 2026: 3, 22 Sep 2026: 1, 29 Sep 2026: 0, 6 Oct 2026: 4, 13 Oct 2026: 7, 20 Oct 2026: 7, 27 Oct 2026: 15, 3 Nov 2026: 5, 10 Nov 2026: 0, 17 Nov 2026: 3, 24 Nov 2026: 0, 1 Dec 2026: 0, 8 Dec 2026: 0, 15 Dec 2026: 4, 22 Dec 2026: 5, 29 Dec 2026: 9</desc>
+<desc id="d">Commits per seven days, by period end. 15 Sep 2026: 3, 22 Sep 2026: 1, 29 Sep 2026: 0, 6 Oct 2026: 4, 13 Oct 2026: 7, 20 Oct 2026: 7, 27 Oct 2026: 15, 3 Nov 2026: 5, 10 Nov 2026: 0, 17 Nov 2026: 3, 24 Nov 2026: 0, 1 Dec 2026: 0, 8 Dec 2026: 0, 15 Dec 2026: 4, 22 Dec 2026: 5, 29 Dec 2026: 10</desc>
 <defs>
   <linearGradient id="line"><stop stop-color="#0969da"/><stop offset="1" stop-color="#008677"/></linearGradient>
   <linearGradient id="sea" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#008677" stop-opacity=".40"/><stop offset="1" stop-color="#0969da" stop-opacity=".015"/></linearGradient>
@@ -37,15 +37,15 @@
   </g>
 </g>
 <text x="26" y="35" text-anchor="start" font-size="15" font-weight="500" fill="#526277">All time</text>
-<text x="26" y="75" text-anchor="start" font-size="34" font-weight="700" fill="#1f2328">1,008</text>
+<text x="26" y="75" text-anchor="start" font-size="34" font-weight="700" fill="#1f2328">1,009</text>
 <text x="187" y="35" text-anchor="start" font-size="15" font-weight="500" fill="#526277">Last 365 days</text>
-<text x="187" y="75" text-anchor="start" font-size="34" font-weight="700" fill="#1f2328">75</text>
+<text x="187" y="75" text-anchor="start" font-size="34" font-weight="700" fill="#1f2328">76</text>
 <path d="M159 25v50" stroke="#e4e9ef"/>
 <text x="348" y="35" text-anchor="start" font-size="15" font-weight="500" fill="#526277">Last 30 days</text>
-<text x="348" y="75" text-anchor="start" font-size="34" font-weight="700" fill="#1f2328">18</text>
+<text x="348" y="75" text-anchor="start" font-size="34" font-weight="700" fill="#1f2328">19</text>
 <path d="M320 25v50" stroke="#e4e9ef"/>
 <text x="509" y="35" text-anchor="start" font-size="15" font-weight="500" fill="#526277">Last 7 days</text>
-<text x="509" y="75" text-anchor="start" font-size="34" font-weight="700" fill="#008677">9</text>
+<text x="509" y="75" text-anchor="start" font-size="34" font-weight="700" fill="#008677">10</text>
 <path d="M481 25v50" stroke="#e4e9ef"/>
 <text x="26" y="136" text-anchor="start" font-size="19" font-weight="700" fill="#1f2328">Weekly commits</text>
 <text x="805" y="136" text-anchor="end" font-size="14" font-weight="500" fill="#526277">9 Sep – 29 Dec 2026</text>
@@ -59,8 +59,8 @@
 <path d="M54 203.75H798" stroke="#e4e9ef" stroke-dasharray="3 5"/>
 <text x="34" y="179.0" text-anchor="end" font-size="13" font-weight="400" fill="#526277">16</text>
 <path d="M54 174.0H798" stroke="#e4e9ef" stroke-dasharray="3 5"/>
-<path d="M54 270.69 L102 285.56 L150 293.0 L198 263.25 L246 240.94 L294 240.94 L342 181.44 L390 255.81 L438 293.0 L486 270.69 L534 293.0 L582 293.0 L630 293.0 L678 263.25 L726 255.81 L774 226.06V293H54Z" fill="url(#sea)"/>
-<path d="M54 270.69 L102 285.56 L150 293.0 L198 263.25 L246 240.94 L294 240.94 L342 181.44 L390 255.81 L438 293.0 L486 270.69 L534 293.0 L582 293.0 L630 293.0 L678 263.25 L726 255.81 L774 226.06" fill="none" stroke="url(#line)" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54 270.69 L102 285.56 L150 293.0 L198 263.25 L246 240.94 L294 240.94 L342 181.44 L390 255.81 L438 293.0 L486 270.69 L534 293.0 L582 293.0 L630 293.0 L678 263.25 L726 255.81 L774 218.62V293H54Z" fill="url(#sea)"/>
+<path d="M54 270.69 L102 285.56 L150 293.0 L198 263.25 L246 240.94 L294 240.94 L342 181.44 L390 255.81 L438 293.0 L486 270.69 L534 293.0 L582 293.0 L630 293.0 L678 263.25 L726 255.81 L774 218.62" fill="none" stroke="url(#line)" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="54" cy="270.69" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>9 Sep – 15 Sep: 3</title></circle>
 <text x="54" y="257.69" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">3</text>
 <text x="54" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">15 Sep</text>
@@ -92,8 +92,8 @@
 <text x="678" y="250.25" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">4</text>
 <circle cx="726" cy="255.81" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>16 Dec – 22 Dec: 5</title></circle>
 <text x="726" y="242.81" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">5</text>
-<circle cx="774" cy="226.06" r="10" fill="#008677" opacity=".17"/>
-<circle cx="774" cy="226.06" r="4.9" stroke="#008677" stroke-width="2.3" fill="#008677"><title>23 Dec – 29 Dec: 9</title></circle>
-<text x="774" y="213.06" text-anchor="middle" font-size="15" font-weight="700" fill="#008677">9</text>
+<circle cx="774" cy="218.62" r="10" fill="#008677" opacity=".17"/>
+<circle cx="774" cy="218.62" r="4.9" stroke="#008677" stroke-width="2.3" fill="#008677"><title>23 Dec – 29 Dec: 10</title></circle>
+<text x="774" y="205.62" text-anchor="middle" font-size="15" font-weight="700" fill="#008677">10</text>
 <text x="774" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">29 Dec</text>
 </g></svg>
