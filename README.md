@@ -9,58 +9,37 @@
 
 <h2>Featured projects</h2>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://denissavishchev.github.io/devis-laboratory/family-pact/"><img src="https://raw.githubusercontent.com/denissavishchev/devis-laboratory/6c846756981397490b50fcd0b313f06d128c8ccf/assets/family-pact.webp" width="100%" alt="Family Pact — a family on a mountain trail"></a>
-      <h3><a href="https://denissavishchev.github.io/devis-laboratory/family-pact/">Family Pact</a></h3>
-      <p>Kids earn rewards for chores and set challenges for the whole family.</p>
-    </td>
-    <td width="34%" valign="top">
-      <a href="https://denissavishchev.github.io/devis-laboratory/orbyrinth/"><img src="https://raw.githubusercontent.com/denissavishchev/devis-laboratory/6c846756981397490b50fcd0b313f06d128c8ccf/assets/orbyrinth.webp" width="100%" alt="Orbyrinth — a marble rolling towards a golden star"></a>
-      <h3><a href="https://denissavishchev.github.io/devis-laboratory/orbyrinth/">Orbyrinth</a></h3>
-      <p>Tilt your phone to guide a marble through a maze without waking the wolf.</p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://denissavishchev.github.io/devis-laboratory/deep-scan/"><img src="https://raw.githubusercontent.com/denissavishchev/devis-laboratory/6c846756981397490b50fcd0b313f06d128c8ccf/assets/deep-scan.webp" width="100%" alt="Deep Scan — a yellow submarine exploring underwater ruins"></a>
-      <h3><a href="https://denissavishchev.github.io/devis-laboratory/deep-scan/">Deep Scan</a></h3>
-      <p>Pilot a tiny submarine. Turn off your light to find creatures hiding in the reef.</p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://apps.apple.com/pl/app/family-pact/id6802198939">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.devislaboratory.for_children">Google Play</a><br>
-      <a href="https://www.instagram.com/familypactclub/">Instagram</a>
-    </td>
-    <td align="center">
-      <a href="https://apps.apple.com/pl/app/orbyrinth/id6827088524">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.devislaboratory.orbyrinth">Google Play</a><br>
-      <a href="https://devis-laboratory.itch.io/orbyrinth">Demo</a> · <a href="https://www.tiktok.com/@orbyrinth">TikTok</a>
-    </td>
-    <td align="center">
-      <a href="https://devis-laboratory.itch.io/deep-scan">Play demo</a> · <a href="https://www.youtube.com/watch?v=U69DKq_z56E">Trailer</a><br>
-      <em>In development</em>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://denissavishchev.github.io/devis-laboratory/family-pact/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/family-pact-dark.webp"><img src="assets/family-pact-light.webp" width="264" alt="Family Pact — Kids earn rewards for chores and set challenges for the whole family."></picture></a>
+  <a href="https://denissavishchev.github.io/devis-laboratory/orbyrinth/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbyrinth-dark.webp"><img src="assets/orbyrinth-light.webp" width="264" alt="Orbyrinth — Tilt your phone to guide a marble through a maze without waking the wolf."></picture></a>
+  <a href="https://denissavishchev.github.io/devis-laboratory/deep-scan/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/deep-scan-dark.webp"><img src="assets/deep-scan-light.webp" width="264" alt="Deep Scan — Pilot a tiny submarine. Switch off your light to find creatures hiding in the reef."></picture></a>
+</p>
+
+<p align="center">
+  <strong>Family Pact</strong> &nbsp; <a href="https://apps.apple.com/pl/app/family-pact/id6802198939">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.devislaboratory.for_children">Google Play</a> · <a href="https://www.instagram.com/familypactclub/">Instagram</a><br>
+  <strong>Orbyrinth</strong> &nbsp; <a href="https://apps.apple.com/pl/app/orbyrinth/id6827088524">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.devislaboratory.orbyrinth">Google Play</a> · <a href="https://devis-laboratory.itch.io/orbyrinth">Demo</a> · <a href="https://www.tiktok.com/@orbyrinth">TikTok</a><br>
+  <strong>Deep Scan</strong> &nbsp; <a href="https://devis-laboratory.itch.io/deep-scan">Play demo</a> · <a href="https://www.youtube.com/watch?v=U69DKq_z56E">Trailer</a>
+</p>
 
 <h2>Public commits</h2>
 
-<table>
-  <tr>
-    <th width="220">All time</th>
-    <th width="220">Last 365 days</th>
-    <th width="220">Last 30 days</th>
-    <th width="220">Last 7 days</th>
-  </tr>
-  <tr>
-    <td align="center"><strong>1,007</strong></td>
-    <td align="center"><strong>74</strong></td>
-    <td align="center"><strong>17</strong></td>
-    <td align="center"><strong>8</strong></td>
-  </tr>
-</table>
+<!-- commits:start -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/commits.svg">
+  <img src="assets/commits-light.svg" width="100%" alt="Public commits — 1,008 all time, 75 in 365 days, 18 in 30 days and 9 in 7 days. Last 16 weeks: 3, 1, 0, 4, 7, 7, 15, 5, 0, 3, 0, 0, 0, 4, 5, 9.">
+</picture>
 
-<sub>Commits I authored on the default branches of public repositories · 29 Dec 2026 (UTC)</sub>
+<sub>Public commits on default branches · Each point ends a seven-day period · 29 Dec 2026 (UTC)</sub>
+
+<details>
+<summary>Monthly totals · Jan 2026 – Dec 2026</summary>
+
+Jan **1** · Feb **0** · Mar **0** · Apr **0** · May **0** · Jun **5**
+
+Jul **4** · Aug **2** · Sep **4** · Oct **38** · Nov **3** · Dec **18**
+
+</details>
+<!-- commits:end -->
 
 <h2>Tools I use</h2>
 
