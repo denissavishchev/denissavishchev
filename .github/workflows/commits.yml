@@ -3,11 +3,9 @@ name: Refresh public commit stats
   workflow_dispatch:
   push:
     branches: [main]
-    paths:
-      - '.github/scripts/commits.py'
-      - '.github/workflows/commits.yml'
   schedule:
-    - cron: "23 5 * * 1"
+    # Check other public repositories and roll the time windows over in UTC.
+    - cron: "7,22,37,52 * * * *"
 
 permissions:
   contents: write
@@ -18,20 +16,32 @@ concurrency:
 
 jobs:
   refresh:
-    if: github.repository == 'denissavishchev/denissavishchev' && github.ref == 'refs/heads/main'
+    if: >-
+      github.repository == 'denissavishchev/denissavishchev' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'push' || github.actor != 'github-actions[bot]')
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
       - name: Check out the profile
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: main
       - name: Read public commit counts
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 .github/scripts/commits.py
+        run: PROFILE_SHA="$(git rev-parse HEAD)" python3 .github/scripts/commits.py
       - name: Save updated chart and totals
+        shell: bash
         run: |
           git add -- README.md assets/commits.svg assets/commits-light.svg
           if git diff --cached --quiet; then exit 0; fi
+          # A new push has its own refresh. Never overwrite a newer README.
+          latest=$(git ls-remote --exit-code origin refs/heads/main | cut -f1)
+          if [ "$latest" != "$(git rev-parse HEAD)" ]; then
+            echo "main has moved. Leaving the update to the next run."
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update public commit stats"

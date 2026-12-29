@@ -5,31 +5,69 @@ import time
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[2]
-QUERY = "author:denissavishchev is:public"
+AUTHOR = "denissavishchev"
+PROFILE = f"{AUTHOR}/{AUTHOR}"
+QUERY = f"author:{AUTHOR} is:public -repo:{PROFILE}"
 START, END = "<!-- commits:start -->", "<!-- commits:end -->"
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 
-def search(qualifier="", page=1, size=100):
-    params = urlencode({"q": QUERY + qualifier, "per_page": size, "page": page})
+def api(path, **params):
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "denissavishchev-profile"}
     if os.getenv("GITHUB_TOKEN"):
         headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
-    request = Request("https://api.github.com/search/commits?" + params, headers=headers)
+    url = f"https://api.github.com/{path}"
+    request = Request(url + ("?" + urlencode(params) if params else ""), headers=headers)
     for attempt in range(3):
-        with urlopen(request, timeout=30) as response:
-            data = json.load(response)
-        if data["incomplete_results"] is False:
-            return data
+        try:
+            with urlopen(request, timeout=30) as response:
+                data = json.load(response)
+            if not isinstance(data, dict) or not data.get("incomplete_results"):
+                return data
+        except HTTPError as exc:
+            if exc.code < 500 or attempt == 2:
+                raise
+        except (URLError, TimeoutError):
+            if attempt == 2:
+                raise
         time.sleep(2 ** attempt)
     raise RuntimeError("Incomplete GitHub search. Keeping the last successful chart.")
 
 
-def authored_days(first, last, seen=None):
+def search(qualifier="", page=1, size=100):
+    return api("search/commits", q=QUERY + qualifier, per_page=size, page=page)
+
+
+def author_day(item):
+    stamp = item["commit"]["author"]["date"]
+    return datetime.fromisoformat(stamp.replace("Z", "+00:00")).astimezone(timezone.utc).date()
+
+
+def profile_days():
+    """Count the author's full main history, including every commit in a fresh push."""
+    meta = api(f"repos/{PROFILE}")
+    if meta["private"] or meta["default_branch"] != "main":
+        raise RuntimeError("Expected the public profile with default branch main.")
+    ref = os.getenv("PROFILE_SHA", "main")
+    commits = {}
+    page = 1
+    while True:
+        items = api(f"repos/{PROFILE}/commits", sha=ref, author=AUTHOR, per_page=100, page=page)
+        for item in items:
+            if item["sha"] in commits or (item.get("author") or {}).get("login") != AUTHOR:
+                raise RuntimeError("Unexpected author or duplicate commit on the profile.")
+            commits[item["sha"]] = author_day(item)
+        if len(items) < 100:
+            return list(commits.values())
+        page += 1
+
+
+def authored_days(first, last):
     # Search exposes at most 1,000 items per query. Split longer periods if needed.
     dates = f" author-date:{first}..{last}"
     data = search(dates)
@@ -38,16 +76,15 @@ def authored_days(first, last, seen=None):
         if first == last:
             raise RuntimeError("Search limit exceeded in one day.")
         mid = first + timedelta(days=(last - first).days // 2)
-        return authored_days(first, mid, seen) + authored_days(mid + timedelta(days=1), last, seen)
+        return authored_days(first, mid) + authored_days(mid + timedelta(days=1), last)
     items = list(data["items"])
     for page in range(2, (count + 99) // 100 + 1):
         items.extend(search(dates, page)["items"])
     if len(items) != count or len({i["url"] for i in items}) != count:
         raise RuntimeError("Search results changed during pagination.")
-    if seen is not None:
-        seen.update(i["sha"] for i in items)
-    return [datetime.fromisoformat(i["commit"]["author"]["date"].replace("Z", "+00:00"))
-            .astimezone(timezone.utc).date() for i in items]
+    if any(i["repository"]["full_name"] == PROFILE or i["repository"]["private"] for i in items):
+        raise RuntimeError("Search returned an unexpected repository.")
+    return [author_day(i) for i in items]
 
 
 def window_start(today):
@@ -187,26 +224,26 @@ def render(today, total, days, root=ROOT):
         raise ValueError("Missing or repeated commit markers in README.md.")
     result = text[:text.index(START)] + START + "\n" + content + "\n" + text[text.index(END):]
     (root / "assets").mkdir(exist_ok=True)
-    for dark, name in [(True, "commits.svg"), (False, "commits-light.svg")]:
-        (root / "assets" / name).write_text(chart(counts, points, dark), encoding="utf-8")
-    readme.write_text(result, encoding="utf-8")
+    outputs = {root / "assets" / name: chart(counts, points, dark)
+               for dark, name in [(True, "commits.svg"), (False, "commits-light.svg")]}
+    outputs[readme] = result
+    for path, content in outputs.items():
+        if not path.exists() or path.read_text(encoding="utf-8") != content:
+            path.write_text(content, encoding="utf-8")
     print(caption, *counts)
 
 
 def read_activity(today):
-    """For pushes, check the exact data used by the chart for the new commit."""
-    head = os.getenv("GITHUB_SHA") if os.getenv("GITHUB_EVENT_NAME") == "push" else None
-    for attempt in range(13):
-        seen = set()
-        days = authored_days(window_start(today), today, seen)
-        if not head or head in seen:
-            break
-        if attempt < 12:
-            time.sleep(15)
-    else:
-        # A collaborator or bot's commit might never match the profile author.
-        print("Using the latest available public counts.")
-    return search(size=1)["total_count"], days
+    # GitHub Search can lag behind a push. Read main directly and exclude it
+    # from both searches, so indexing cannot double-count the profile later.
+    first = window_start(today)
+    profile = profile_days()
+    other_total = search(size=1)["total_count"]
+    others = authored_days(first, today)
+    if other_total < len(others) or other_total != search(size=1)["total_count"]:
+        raise RuntimeError("Public counts changed during refresh. Retry on the next run.")
+    recent = [day for day in profile if first <= day <= today]
+    return len(profile) + other_total, recent + others
 
 
 if __name__ == "__main__":
