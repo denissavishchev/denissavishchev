@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="832" height="344" viewBox="0 0 832 344" role="img" aria-labelledby="t d">
 <title id="t">Public commits by Denis Savishchev</title>
-<desc id="d">Commits per seven days, by period end. 15 Sep 2026: 3, 22 Sep 2026: 1, 29 Sep 2026: 0, 6 Oct 2026: 4, 13 Oct 2026: 7, 20 Oct 2026: 7, 27 Oct 2026: 15, 3 Nov 2026: 5, 10 Nov 2026: 0, 17 Nov 2026: 3, 24 Nov 2026: 0, 1 Dec 2026: 0, 8 Dec 2026: 0, 15 Dec 2026: 4, 22 Dec 2026: 5, 29 Dec 2026: 13</desc>
+<desc id="d">Commits per seven days, by period end. 16 Sep 2026: 3, 23 Sep 2026: 0, 30 Sep 2026: 0, 7 Oct 2026: 4, 14 Oct 2026: 9, 21 Oct 2026: 6, 28 Oct 2026: 14, 4 Nov 2026: 5, 11 Nov 2026: 1, 18 Nov 2026: 2, 25 Nov 2026: 0, 2 Dec 2026: 0, 9 Dec 2026: 0, 16 Dec 2026: 6, 23 Dec 2026: 3, 30 Dec 2026: 13</desc>
 <defs>
   <linearGradient id="line"><stop stop-color="#0969da"/><stop offset="1" stop-color="#008677"/></linearGradient>
   <linearGradient id="sea" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#008677" stop-opacity=".40"/><stop offset="1" stop-color="#0969da" stop-opacity=".015"/></linearGradient>
@@ -48,7 +48,7 @@
 <text x="509" y="75" text-anchor="start" font-size="34" font-weight="700" fill="#008677">13</text>
 <path d="M481 25v50" stroke="#e4e9ef"/>
 <text x="26" y="136" text-anchor="start" font-size="19" font-weight="700" fill="#1f2328">Weekly commits</text>
-<text x="805" y="136" text-anchor="end" font-size="14" font-weight="500" fill="#526277">9 Sep – 29 Dec 2026</text>
+<text x="805" y="136" text-anchor="end" font-size="14" font-weight="500" fill="#526277">10 Sep – 30 Dec 2026</text>
 <text x="34" y="298.0" text-anchor="end" font-size="13" font-weight="400" fill="#526277">0</text>
 <path d="M54 293.0H798" stroke="#e4e9ef"/>
 <text x="34" y="268.25" text-anchor="end" font-size="13" font-weight="400" fill="#526277">4</text>
@@ -59,41 +59,41 @@
 <path d="M54 203.75H798" stroke="#e4e9ef" stroke-dasharray="3 5"/>
 <text x="34" y="179.0" text-anchor="end" font-size="13" font-weight="400" fill="#526277">16</text>
 <path d="M54 174.0H798" stroke="#e4e9ef" stroke-dasharray="3 5"/>
-<path d="M54 270.69 L102 285.56 L150 293.0 L198 263.25 L246 240.94 L294 240.94 L342 181.44 L390 255.81 L438 293.0 L486 270.69 L534 293.0 L582 293.0 L630 293.0 L678 263.25 L726 255.81 L774 196.31V293H54Z" fill="url(#sea)"/>
-<path d="M54 270.69 L102 285.56 L150 293.0 L198 263.25 L246 240.94 L294 240.94 L342 181.44 L390 255.81 L438 293.0 L486 270.69 L534 293.0 L582 293.0 L630 293.0 L678 263.25 L726 255.81 L774 196.31" fill="none" stroke="url(#line)" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="54" cy="270.69" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>9 Sep – 15 Sep: 3</title></circle>
+<path d="M54 270.69 L102 293.0 L150 293.0 L198 263.25 L246 226.06 L294 248.38 L342 188.88 L390 255.81 L438 285.56 L486 278.12 L534 293.0 L582 293.0 L630 293.0 L678 248.38 L726 270.69 L774 196.31V293H54Z" fill="url(#sea)"/>
+<path d="M54 270.69 L102 293.0 L150 293.0 L198 263.25 L246 226.06 L294 248.38 L342 188.88 L390 255.81 L438 285.56 L486 278.12 L534 293.0 L582 293.0 L630 293.0 L678 248.38 L726 270.69 L774 196.31" fill="none" stroke="url(#line)" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="54" cy="270.69" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>10 Sep – 16 Sep: 3</title></circle>
 <text x="54" y="257.69" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">3</text>
-<text x="54" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">15 Sep</text>
-<circle cx="102" cy="285.56" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>16 Sep – 22 Sep: 1</title></circle>
-<text x="102" y="272.56" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">1</text>
-<circle cx="150" cy="293.0" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>23 Sep – 29 Sep: 0</title></circle>
-<circle cx="198" cy="263.25" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>30 Sep – 6 Oct: 4</title></circle>
+<text x="54" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">16 Sep</text>
+<circle cx="102" cy="293.0" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>17 Sep – 23 Sep: 0</title></circle>
+<circle cx="150" cy="293.0" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>24 Sep – 30 Sep: 0</title></circle>
+<circle cx="198" cy="263.25" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>1 Oct – 7 Oct: 4</title></circle>
 <text x="198" y="250.25" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">4</text>
-<text x="198" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">6 Oct</text>
-<circle cx="246" cy="240.94" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>7 Oct – 13 Oct: 7</title></circle>
-<text x="246" y="227.94" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">7</text>
-<circle cx="294" cy="240.94" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>14 Oct – 20 Oct: 7</title></circle>
-<text x="294" y="227.94" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">7</text>
-<circle cx="342" cy="181.44" r="10" fill="#ae5100" opacity=".17"/>
-<circle cx="342" cy="181.44" r="4.9" stroke="#ae5100" stroke-width="2.3" fill="#ae5100"><title>21 Oct – 27 Oct: 15</title></circle>
-<text x="342" y="168.44" text-anchor="middle" font-size="15" font-weight="700" fill="#ae5100">15</text>
-<text x="342" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">27 Oct</text>
-<circle cx="390" cy="255.81" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>28 Oct – 3 Nov: 5</title></circle>
+<text x="198" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">7 Oct</text>
+<circle cx="246" cy="226.06" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>8 Oct – 14 Oct: 9</title></circle>
+<text x="246" y="213.06" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">9</text>
+<circle cx="294" cy="248.38" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>15 Oct – 21 Oct: 6</title></circle>
+<text x="294" y="235.38" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">6</text>
+<circle cx="342" cy="188.88" r="10" fill="#ae5100" opacity=".17"/>
+<circle cx="342" cy="188.88" r="4.9" stroke="#ae5100" stroke-width="2.3" fill="#ae5100"><title>22 Oct – 28 Oct: 14</title></circle>
+<text x="342" y="175.88" text-anchor="middle" font-size="15" font-weight="700" fill="#ae5100">14</text>
+<text x="342" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">28 Oct</text>
+<circle cx="390" cy="255.81" r="3.5" stroke="#0969da" stroke-width="2.3" fill="#ffffff"><title>29 Oct – 4 Nov: 5</title></circle>
 <text x="390" y="242.81" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">5</text>
-<circle cx="438" cy="293.0" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>4 Nov – 10 Nov: 0</title></circle>
-<circle cx="486" cy="270.69" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>11 Nov – 17 Nov: 3</title></circle>
-<text x="486" y="257.69" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">3</text>
-<text x="486" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">17 Nov</text>
-<circle cx="534" cy="293.0" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>18 Nov – 24 Nov: 0</title></circle>
-<circle cx="582" cy="293.0" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>25 Nov – 1 Dec: 0</title></circle>
-<circle cx="630" cy="293.0" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>2 Dec – 8 Dec: 0</title></circle>
-<text x="630" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">8 Dec</text>
-<circle cx="678" cy="263.25" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>9 Dec – 15 Dec: 4</title></circle>
-<text x="678" y="250.25" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">4</text>
-<circle cx="726" cy="255.81" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>16 Dec – 22 Dec: 5</title></circle>
-<text x="726" y="242.81" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">5</text>
+<circle cx="438" cy="285.56" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>5 Nov – 11 Nov: 1</title></circle>
+<text x="438" y="272.56" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">1</text>
+<circle cx="486" cy="278.12" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>12 Nov – 18 Nov: 2</title></circle>
+<text x="486" y="265.12" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">2</text>
+<text x="486" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">18 Nov</text>
+<circle cx="534" cy="293.0" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>19 Nov – 25 Nov: 0</title></circle>
+<circle cx="582" cy="293.0" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>26 Nov – 2 Dec: 0</title></circle>
+<circle cx="630" cy="293.0" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>3 Dec – 9 Dec: 0</title></circle>
+<text x="630" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">9 Dec</text>
+<circle cx="678" cy="248.38" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>10 Dec – 16 Dec: 6</title></circle>
+<text x="678" y="235.38" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">6</text>
+<circle cx="726" cy="270.69" r="3.5" stroke="#008677" stroke-width="2.3" fill="#ffffff"><title>17 Dec – 23 Dec: 3</title></circle>
+<text x="726" y="257.69" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">3</text>
 <circle cx="774" cy="196.31" r="10" fill="#008677" opacity=".17"/>
-<circle cx="774" cy="196.31" r="4.9" stroke="#008677" stroke-width="2.3" fill="#008677"><title>23 Dec – 29 Dec: 13</title></circle>
+<circle cx="774" cy="196.31" r="4.9" stroke="#008677" stroke-width="2.3" fill="#008677"><title>24 Dec – 30 Dec: 13</title></circle>
 <text x="774" y="183.31" text-anchor="middle" font-size="15" font-weight="700" fill="#008677">13</text>
-<text x="774" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">29 Dec</text>
+<text x="774" y="322" text-anchor="middle" font-size="14" font-weight="500" fill="#526277">30 Dec</text>
 </g></svg>
