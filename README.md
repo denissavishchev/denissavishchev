@@ -26,17 +26,17 @@
 <!-- commits:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/commits.svg">
-  <img src="assets/commits-light.svg" width="100%" alt="Public commits — 1,015 all time, 82 in 365 days, 25 in 30 days and 16 in 7 days. Last 16 weeks: 3, 0, 0, 5, 8, 10, 10, 5, 1, 2, 0, 0, 0, 6, 3, 16.">
+  <img src="assets/commits-light.svg" width="100%" alt="Public commits — 1,016 all time, 83 in 365 days, 26 in 30 days and 17 in 7 days. Last 16 weeks: 3, 0, 1, 4, 8, 10, 15, 0, 2, 1, 0, 0, 0, 6, 3, 17.">
 </picture>
 
-<sub>Public commits on default branches · Each point ends a seven-day period · 31 Dec 2026 (UTC)</sub>
+<sub>Public commits on default branches · Each point ends a seven-day period · 1 Jan 2027 (UTC)</sub>
 
 <details>
-<summary>Monthly totals · Jan 2026 – Dec 2026</summary>
+<summary>Monthly totals · Feb 2026 – Jan 2027</summary>
 
-Jan **1** · Feb **0** · Mar **0** · Apr **0** · May **0** · Jun **5**
+Feb **0** · Mar **0** · Apr **0** · May **0** · Jun **5** · Jul **4**
 
-Jul **4** · Aug **2** · Sep **4** · Oct **38** · Nov **3** · Dec **25**
+Aug **2** · Sep **4** · Oct **38** · Nov **3** · Dec **26** · Jan **0**
 
 </details>
 <!-- commits:end -->
